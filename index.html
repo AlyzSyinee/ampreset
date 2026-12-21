@@ -2,27 +2,18 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ALYZPRESET</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html,body{width:100%;height:100%;overflow:hidden;background:#fff}
-iframe{width:100%;height:100%;height:100dvh;border:none;display:block;background:#fff}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent !important;-webkit-touch-callout:none !important;outline:none !important}
+html,body{width:100%;height:100%;overflow:hidden;background:#fff;-webkit-user-select:none !important;user-select:none !important;-webkit-touch-callout:none !important}
+iframe{width:100%;height:100%;height:100dvh;border:none;display:block;background:#fff;-webkit-tap-highlight-color:transparent}
+a,button,div,img{ -webkit-tap-highlight-color:transparent !important; }
+::selection{background:transparent !important;color:inherit !important}
+::-moz-selection{background:transparent !important;color:inherit !important}
 </style>
 </head>
 <body>
-<iframe src="https://proxy.alyzsaderz.workers.dev/web/id" allow="clipboard-write; autoplay; fullscreen"></iframe>
-<script>
-  // kalo iframe-nya ke-detect mau mental ke templateviral asli, balikin ke Alyz
-  const frame = document.querySelector('iframe');
-  setInterval(()=>{
-    try{
-      const u = frame.contentWindow.location.href;
-      if(u && u.includes('templateviral.web.id')){
-        frame.src = u.replace('https://templateviral.web.id/', 'https://proxy.alyzsaderz.workers.dev/web/').replace('http://templateviral.web.id/', 'https://proxy.alyzsaderz.workers.dev/web/');
-      }
-    }catch(e){}
-  }, 1000);
-</script>
+<iframe src="https://proxy.alyzsaderz.workers.dev/id"></iframe>
 </body>
 </html>
