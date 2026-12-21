@@ -2,18 +2,31 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
 <title>ALYZPRESET</title>
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#000000">
+<link rel="manifest" href="/manifest.json">
 <style>
-*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent !important;-webkit-touch-callout:none !important;outline:none !important}
-html,body{width:100%;height:100%;overflow:hidden;background:#fff;-webkit-user-select:none !important;user-select:none !important;-webkit-touch-callout:none !important}
-iframe{width:100%;height:100%;height:100dvh;border:none;display:block;background:#fff;-webkit-tap-highlight-color:transparent}
-a,button,div,img{ -webkit-tap-highlight-color:transparent !important; }
-::selection{background:transparent !important;color:inherit !important}
-::-moz-selection{background:transparent !important;color:inherit !important}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{width:100%;height:100%;overflow:hidden;background:#000}
+iframe{width:100%;height:100%;height:100dvh;border:none;display:block;background:#fff}
 </style>
 </head>
 <body>
-<iframe src="https://proxy.alyzsaderz.workers.dev/id"></iframe>
+<iframe id="frame" src="https://proxy.alyzsaderz.workers.dev/id" allow="clipboard-write; autoplay; fullscreen"></iframe>
+<script>
+// klik pertama dimana aja di web lu = langsung fullscreen, nggak ada tombol
+function autoFullscreen(){
+  if(document.fullscreenElement) return;
+  var el = document.documentElement;
+  if(el.requestFullscreen) el.requestFullscreen().catch(()=>{});
+  else if(el.webkitRequestFullscreen) el.webkitRequestFullscreen();
+}
+document.addEventListener('click', autoFullscreen, true);
+document.addEventListener('touchstart', autoFullscreen, true);
+</script>
 </body>
 </html>
