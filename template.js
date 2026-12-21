@@ -3,7 +3,7 @@
 ᘎ 𝗖𝗿𝗲𝗮𝘁𝗼𝗿 : Rin imup (edited by Alyz)
 ᘎ 𝗕𝗮𝘀𝗲 : https://templateviral.web.id/id
 ᘎ 𝗦𝘂𝗺𝗯𝗲𝗿 : https://whatsapp.com/channel/0029Vb8SClgHQbRwhvyMDo0m
-✎ 𝗡𝗼𝘁𝗲 : Versi browser, tanpa Node, tanpa server, lewat worker
+✎ 𝗡𝗼𝘁𝗲 : Versi browser, tanpa Node, tanpa server, lewat worker /proxy?url=
 **/
 
 const creator = 'Rin imup';
@@ -23,7 +23,6 @@ const sampleInput = {
 
 function sleep(ms){ return new Promise(r=>setTimeout(r,ms)); }
 
-// GANTI axios -> fetch lewat worker
 async function fetchWithRetry(targetUrl, opts={}){
   const maxRetries = opts.maxRetries || 3;
   let last = null;
@@ -80,7 +79,6 @@ function isStaticOrNoiseUrl(u){
   return l.includes('favicon.png') || l.includes('social-card.png') || l.includes('cloudflareinsights.com') || l.includes('schema.org') || l.includes('/privacy') || l.includes('/terms') || l.includes('/how-it-works') || l.includes('/auth/');
 }
 
-// GANTI cheerio -> DOMParser bawaan browser
 function extractTokensAndAssets(html, pageUrl){
   const doc = new DOMParser().parseFromString(html||'', 'text/html');
   const tokens={};
@@ -136,7 +134,6 @@ function extractEmbeddedDataFromScripts(scriptTexts){
         if(base.startsWith('/api/')) apiEndpoints.add(`${ORIGIN_URL}${base}`);
       }
     }
-    // Cari JSON array [{id, title}]
     const re=/\[\s*\{\s*"id"\s*:\s*"?[^",}]+"?\s*,\s*"title"\s*:\s*"[^"]+"/g;
     let m;
     while((m=re.exec(code))!==null){
@@ -225,9 +222,6 @@ async function scrape(input){
     const embedded=extractEmbeddedDataFromScripts(scriptTexts);
     collected.push(...embedded.embeddedTemplates);
 
-    // Sandbox / Headless dihapus - di browser nggak bisa pake puppeteer/jsdom
-    // Tapi DOMParser + embedded udah cukup buat templateviral
-
     let final=deduplicateTemplates(collected);
     if(cat && cat!=='all') final=final.filter(t=>t.category.toLowerCase().includes(cat));
     if(q) final=final.filter(t=>t.title.toLowerCase().includes(q)||t.id.toLowerCase().includes(q)||t.category.toLowerCase().includes(q));
@@ -252,6 +246,5 @@ async function scrape(input){
   }
 }
 
-// GANTI module.exports -> window, biar bisa dipanggil dari index.html
 window.TemplateViral = { scrape, sampleInput };
 window.scrape = scrape;
