@@ -4,7 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>ALYZPRESET</title>
-<script src="https://proxy.alyzsaderz.workers.dev/?url=https%3A%2F%2Funpkg.com%2F%40ffmpeg%2Fffmpeg%400.12.6%2Fdist%2Fffmpeg.min.js"></script>
+<script src="https://proxy.alyzsaderz.workers.dev/proxy?url=https%3A%2F%2Funpkg.com%2F%40ffmpeg%2Fffmpeg%400.12.6%2Fdist%2Fffmpeg.min.js"></script>
+<script src="/template.js"></script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
 html{scroll-behavior:smooth}
@@ -51,6 +52,7 @@ h1 span{font-weight:200;color:#aaa}
 .card-info{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:12px}
 .card-info b{font-size:14px;line-height:1.2;display:block}
 .card-info p{font-size:11px;color:#aaa;margin-top:3px}
+.card-thumb img.cover{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
 #detail{display:none;position:fixed;inset:0;z-index:50;background:#000;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
 #detail.show{display:block;animation:detailIn .45s cubic-bezier(.2,.9,.3,1.1) both}
 @keyframes detailIn{from{opacity:0;transform:translateY(24px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
@@ -113,166 +115,114 @@ footer{padding:18px;text-align:center;font-size:11px;letter-spacing:1px;color:#6
 </style>
 </head>
 <body>
-<div id="loading">
-  <img class="load-img" src="/media/fotoitachi.jpg" alt="">
-  <div style="text-align:center"><div class="load-title">ALYZ PRESET</div><div class="load-sub" style="margin-top:6px">LIQUID • GLASS • MONOCHROME</div></div>
-  <div class="load-bar-wrap"><div class="load-bar"></div></div>
-</div>
-
+<div id="loading"><img class="load-img" src="/media/fotoitachi.jpg" alt=""><div style="text-align:center"><div class="load-title">ALYZ PRESET</div><div class="load-sub" style="margin-top:6px">LIQUID • GLASS • MONOCHROME</div></div><div class="load-bar-wrap"><div class="load-bar"></div></div></div>
 <div id="home">
   <div class="top-badge glass"><i></i> ALYZPRESET • 2026</div>
   <h1>THIS IS<br><span>ALYZ PRESET</span></h1>
   <p class="desc">Selamat datang di website ALYZPRESET, support me tiktok : @aizxstechu</p>
   <div class="social">
-    <a href="https://www.tiktok.com/@aizxstechu" target="_blank" rel="noopener" class="glass">
-      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
-      TikTok <small>@aizxstechu</small>
-    </a>
-    <a href="https://wa.me/6283176204764" target="_blank" rel="noopener" class="glass">
-      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35zM12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88zm8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41z"/></svg>
-      WhatsApp
-    </a>
+    <a href="https://www.tiktok.com/@aizxstechu" target="_blank" rel="noopener" class="glass"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>TikTok <small>@aizxstechu</small></a>
+    <a href="https://wa.me/6283176204764" target="_blank" rel="noopener" class="glass"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35zM12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.88-9.89 9.88zm8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.47-8.41z"/></svg>WhatsApp</a>
   </div>
-  <div class="section-head"><b>ALL PRESET</b><span id="countLabel"></span></div>
+  <div class="section-head"><b>ALL PRESET</b><span id="countLabel">LOADING...</span></div>
   <div class="grid" id="presetGrid"></div>
   <footer>©alyzpreset - 2026</footer>
 </div>
-
 <div id="detail">
   <div class="detail-wrap">
     <div class="preview-box">
       <canvas id="canvas" width="540" height="960"></canvas>
       <div class="title-inside-video glass" id="detailTitle">PRESET</div>
-      <button class="back-inside-video glass-strong" onclick="closeDetail()">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
-      </button>
+      <button class="back-inside-video glass-strong" onclick="closeDetail()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
       <div class="preview-count glass" id="photoCountBadge"></div>
       <div class="preview-overlay" id="overlayBtn"><button class="center-btn glass-strong" onclick="togglePlay()"><svg id="bigPlayIcon" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button></div>
     </div>
-    <div class="controls">
-      <button class="primary" id="mainPlayBtn" onclick="togglePlay()"><svg id="playIcon" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span id="playLabel">PLAY</span></button>
-      <button class="ghost" onclick="togglePlay()"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>PAUSE</button>
-    </div>
+    <div class="controls"><button class="primary" id="mainPlayBtn" onclick="togglePlay()"><svg id="playIcon" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span id="playLabel">PLAY</span></button><button class="ghost" onclick="togglePlay()"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>PAUSE</button></div>
     <audio id="audio" controls playsinline></audio>
     <div class="shapes-head"><b>SHAPE</b><span id="slotsInfo"></span></div>
     <div class="shapes-scroll" id="slots"></div>
-    <button class="download-btn" id="dlBtn" onclick="renderDownload()" disabled>
-      <div class="dl-progress" id="dlProgressBg"></div>
-      <div class="dl-shimmer"></div>
-      <span class="spinner"></span>
-      <svg class="dl-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
-      <span id="dlText">DOWNLOAD</span>
-    </button>
+    <button class="download-btn" id="dlBtn" onclick="renderDownload()" disabled><div class="dl-progress" id="dlProgressBg"></div><div class="dl-shimmer"></div><span class="spinner"></span><svg class="dl-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg><span id="dlText">DOWNLOAD</span></button>
     <div class="progress" id="prog"><i id="progBar"></i></div>
     <footer>©alyzpreset - 2026</footer>
   </div>
 </div>
-
 <script>
-let currentFile='', currentName='', currentId=1;
-let clips=[], photoSlots=[], userPhotos=[], activeShapeIdx=0;
-let totalTimeSec=0, fps=30;
-let isPlaying=false, rafId=null, startTime=0, pausedAt=0;
-const canvas=document.getElementById('canvas');
-const ctx=canvas.getContext('2d');
-const audioEl=document.getElementById('audio');
-const grid=document.getElementById('presetGrid');
+const WORKER='https://proxy.alyzsaderz.workers.dev';
+const PROXY = (u)=> WORKER + '/proxy?url=' + encodeURIComponent(u);
+let currentId=1, currentName='', clips=[], photoSlots=[], userPhotos=[], totalTimeSec=14.9, fps=30, isPlaying=false, rafId=null, startTime=0, pausedAt=0;
+const canvas=document.getElementById('canvas'); const ctx=canvas.getContext('2d'); const audioEl=document.getElementById('audio'); const grid=document.getElementById('presetGrid');
 window.addEventListener('load',()=> setTimeout(()=> document.getElementById('loading').classList.add('hide'),1300));
 setTimeout(()=> document.getElementById('loading').classList.add('hide'),2500);
-async function discoverFiles(){
-  try{ const r=await fetch('/preset/list.json'); if(r.ok){ const arr=await r.json(); if(Array.isArray(arr)&&arr.length) return arr.filter(f=>f.endsWith('.xml')); } }catch(e){}
-  try{ const r=await fetch('/preset/'); if(r.ok){ const html=await r.text(); const m=[...html.matchAll(/href="([^"]+\.xml)"/g)].map(x=>x[1].split('/').pop()); const u=[...new Set(m)]; if(u.length) return u; } }catch(e){}
-  const found=[]; for(let i=1;i<=100;i++){ try{ const r=await fetch(`/preset/preset${i}.xml`,{method:'HEAD'}); if(r.ok) found.push(`preset${i}.xml`); }catch(e){} } return found;
-}
-function parseFileName(fn){ const b=fn.replace('.xml',''); const m=b.match(/^(.*?)(\d+)$/); if(m) return {name:m[1],id:parseInt(m[2],10)}; return {name:b,id:1}; }
-async function loadOnePreset(fn){ try{ const res=await fetch(`/preset/${encodeURIComponent(fn)}`); if(!res.ok) return null; const text=await res.text(); const xml=new DOMParser().parseFromString(text,'text/xml'); const scene=xml.querySelector('scene'); const title=scene?.getAttribute('title')||fn.replace('.xml',''); const {name,id}=parseFileName(fn); return {filename:fn,name,id,title,xmlText:text,xmlDoc:xml}; }catch(e){ return null; } }
 (async function buildHome(){
-  const files=await discoverFiles(); let shown=0;
-  for(const f of files){ const d=await loadOnePreset(f); if(!d) continue; shown++;
+  let templates=[];
+  try{
+    const res = await window.TemplateViral.scrape({url:'https://templateviral.web.id/id', category:'all', limit:30, includeDetails:true});
+    if(res && res.ok) templates = res.data.templates;
+  }catch(e){ console.log('template.js gagal', e); }
+  if(!templates.length){
+    try{
+      const r=await fetch('/preset/list.json'); if(r.ok){ const arr=await r.json(); for(const f of arr){ const rr=await fetch('/preset/'+encodeURIComponent(f)); const txt=await rr.text(); const xml=new DOMParser().parseFromString(txt,'text/xml'); const title=xml.querySelector('scene')?.getAttribute('title')||f; templates.push({id:f, title, filename:f, local:true, xmlText:txt, xmlDoc:xml}); } }
+    }catch(e){}
+  }
+  let shown=0;
+  for(const t of templates){
+    shown++;
     const card=document.createElement('div'); card.className='card glass'; card.style.animationDelay=(shown*0.05)+'s';
-    card.innerHTML=`<div class="card-thumb"><div class="card-num glass">${d.name.toUpperCase()} ${String(d.id).padStart(2,'0')}</div><div class="card-play glass"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M10 8l6 4-6 4V8z" fill="white" stroke="none"/></svg><div class="card-info"><b>${d.title}</b><p>${d.filename}</p></div></div>`;
-    card.onclick=()=> openDetail(d); grid.appendChild(card);
+    const cover = t.coverUrl ? `<img class="cover" src="${PROXY(t.coverUrl)}" onerror="this.style.display='none'">` : `<svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M10 8l6 4-6 4V8z" fill="white" stroke="none"/></svg>`;
+    card.innerHTML=`<div class="card-thumb">${cover}<div class="card-num glass">${String(shown).padStart(2,'0')}</div><div class="card-play glass"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div><div class="card-info"><b>${t.title}</b><p>${t.id}</p></div></div>`;
+    card.onclick=()=>{ if(t.local) openDetailLocal(t); else openViralDetail(t); };
+    grid.appendChild(card);
   }
   document.getElementById('countLabel').innerText=shown+' PRESET';
 })();
-function parseNum(v,def=0){ const n=parseFloat(v); return isNaN(n)?def:n; }
+function parseNum(v,d=0){ const n=parseFloat(v); return isNaN(n)?d:n; }
 function lerp(a,b,t){ return a+(b-a)*t; }
-function sampleKFs(kfs,local){ if(!kfs.length) return null; if(kfs.length===1) return kfs[0].v; let prev=kfs[0], next=kfs[kfs.length-1]; for(let i=0;i<kfs.length;i++){ if(kfs[i].t<=local) prev=kfs[i]; if(kfs[i].t>=local){ next=kfs[i]; break; } } if(prev===next) return prev.v; const span=(next.t-prev.t)||1; const t=Math.max(0,Math.min(1,(local-prev.t)/span)); if(Array.isArray(prev.v)) return prev.v.map((v,i)=> lerp(v,next.v[i]||v,t)); return lerp(prev.v,next.v,t); }
+function sampleKFs(kfs,l){ if(!kfs.length) return null; if(kfs.length===1) return kfs[0].v; let p=kfs[0], n=kfs[kfs.length-1]; for(let i=0;i<kfs.length;i++){ if(kfs[i].t<=l) p=kfs[i]; if(kfs[i].t>=l){ n=kfs[i]; break; } } if(p===n) return p.v; const s=(n.t-p.t)||1; const t=Math.max(0,Math.min(1,(l-p.t)/s)); if(Array.isArray(p.v)) return p.v.map((v,i)=> lerp(v,n.v[i]||v,t)); return lerp(p.v,n.v,t); }
 function getKFs(el,tag){ if(!el) return []; const node=el.querySelector(tag); if(!node) return []; const kfs=[...node.querySelectorAll('kf')].map(k=>({t:parseNum(k.getAttribute('t'),0),v:k.getAttribute('v')})); if(!kfs.length && node.getAttribute('value')!==null) return [{t:0,v:node.getAttribute('value')}]; return kfs.map(k=>{ if(typeof k.v==='string'&&k.v.includes(',')) return {t:k.t,v:k.v.split(',').map(parseNum)}; return {t:k.t,v:parseNum(k.v,0)}; }); }
-function getEffectProp(shape,part,propName){ const eff=[...shape.getElementsByTagName('effect')].find(e=>(e.getAttribute('id')||'').includes(part)); if(!eff) return null; const prop=[...eff.getElementsByTagName('property')].find(p=>p.getAttribute('name')===propName); if(!prop) return null; const kfs=[...prop.querySelectorAll('kf')].map(k=>({t:parseNum(k.getAttribute('t'),0),v:parseNum(k.getAttribute('v'),0)})); if(kfs.length) return {kfs}; return {value:prop.getAttribute('value')}; }
-function parseXMLReal(xmlDoc){
-  const scene=xmlDoc.querySelector('scene'); fps=parseNum(scene?.getAttribute('fps'),30); totalTimeSec=parseNum(scene?.getAttribute('totalTime'),0)/1000;
-  const shapes=[...xmlDoc.getElementsByTagName('shape')];
-  const photoShapes=shapes.filter(s=>{ if(s.getAttribute('hidden')==='true') return false; if(s.getAttribute('fillType')!=='media') return false; if(!s.getAttribute('fillImage')) return false; return true; });
-  const slotMap=new Map(); const allClips=[];
-  photoShapes.forEach(s=>{
-    const key=s.getAttribute('fillImage'); const start=parseNum(s.getAttribute('startTime'),0)/1000; const end=parseNum(s.getAttribute('endTime'),0)/1000; const tf=s.querySelector('transform');
-    const allEffects=[...s.getElementsByTagName('effect')].map(e=>{ const props={}; [...e.getElementsByTagName('property')].forEach(p=>{ const pname=p.getAttribute('name'); const kfs=[...p.querySelectorAll('kf')].map(k=>({t:parseNum(k.getAttribute('t'),0),v:parseNum(k.getAttribute('v'),0)})); props[pname]=kfs.length?{kfs}:{value:parseNum(p.getAttribute('value'),0)}; }); return {id:(e.getAttribute('id')||'').toLowerCase(), props}; });
-    const clip={key,start,end,duration:Math.max(end-start,0.05),scaleKFs:getKFs(tf,'scale'),locKFs:getKFs(tf,'location'),rotKFs:getKFs(tf,'rotation'),opKFs:getKFs(tf,'opacity'),allEffects};
-    allClips.push(clip);
-    if(!slotMap.has(key)) slotMap.set(key,{key,firstStart:start,clips:[clip]}); else slotMap.get(key).clips.push(clip);
-  });
-  allClips.sort((a,b)=>a.start-b.start);
-  const slots=[...slotMap.values()].sort((a,b)=>a.firstStart-b.firstStart);
-  return {slots,clips:allClips};
-}
-function openDetail(data){ currentFile=data.filename; currentName=data.name; currentId=data.id; const parsed=parseXMLReal(data.xmlDoc); clips=parsed.clips; photoSlots=parsed.slots; userPhotos=new Array(photoSlots.length).fill(null); activeShapeIdx=0; isPlaying=false; pausedAt=0; cancelAnimationFrame(rafId); audioEl.pause(); audioEl.currentTime=0; document.getElementById('detailTitle').innerText=data.title.toUpperCase(); document.getElementById('photoCountBadge').innerText=photoSlots.length+' • '+totalTimeSec.toFixed(1)+'s'; document.getElementById('slotsInfo').innerText=`0 / ${photoSlots.length}`; document.getElementById('dlBtn').disabled=true; document.getElementById('playLabel').innerText='PLAY'; document.getElementById('mainPlayBtn').classList.remove('playing'); const baseAudio=`${currentName}${currentId}`; const cands=[`/media/${encodeURIComponent(baseAudio)}.mp3`,`/media/preset${currentId}.mp3`,`/audio/${encodeURIComponent(baseAudio)}.mp3`]; let ai=0; const tryA=()=>{ if(ai<cands.length) audioEl.src=cands[ai++]; }; audioEl.onerror=()=>tryA(); tryA(); const slotsEl=document.getElementById('slots'); slotsEl.innerHTML=''; photoSlots.forEach((slot,idx)=>{ const label=document.createElement('label'); label.className='shape-card'+(idx===0?' active':''); label.innerHTML=`<img><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>SHAPE ${idx+1}</div><span class="num2">SHAPE ${idx+1}</span><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></span><input type="file" accept="image/*" hidden>`; const input=label.querySelector('input'); const img=label.querySelector('img'); label.addEventListener('click',()=>{ document.querySelectorAll('.shape-card').forEach(c=>c.classList.remove('active')); label.classList.add('active'); activeShapeIdx=idx; if(userPhotos[idx]) drawFrameAt(slot.clips[0].start); }); input.onchange=e=>{ const f=e.target.files[0]; if(!f) return; const url=URL.createObjectURL(f); userPhotos[idx]=url; img.src=url; label.classList.add('filled'); document.querySelectorAll('.shape-card').forEach(c=>c.classList.remove('active')); label.classList.add('active'); activeShapeIdx=idx; updateSlotsState(); drawFrameAt(slot.clips[0].start); }; slotsEl.appendChild(label); }); ctx.fillStyle='#000'; ctx.fillRect(0,0,540,960); document.getElementById('detail').classList.add('show'); document.getElementById('detail').scrollTop=0; }
-function updateSlotsState(){ const filled=userPhotos.filter(Boolean).length; document.getElementById('slotsInfo').innerText=`${filled} / ${photoSlots.length}`; document.getElementById('dlBtn').disabled=filled!==photoSlots.length; }
-function closeDetail(){ isPlaying=false; cancelAnimationFrame(rafId); audioEl.pause(); document.getElementById('detail').classList.remove('show'); document.getElementById('playLabel').innerText='PLAY'; document.getElementById('mainPlayBtn').classList.remove('playing'); document.getElementById('bigPlayIcon').innerHTML='<path d="M8 5v14l11-7z"/>'; document.getElementById('playIcon').innerHTML='<path d="M8 5v14l11-7z"/>'; }
-let imgCache={}; function getImg(src){ return new Promise(res=>{ if(imgCache[src]) return res(imgCache[src]); const im=new Image(); im.src=src; im.onload=()=>{ imgCache[src]=im; res(im); }; im.onerror=()=>res(null); }); }
-async function drawFrameAt(timeSec){ let clip=clips.find(c=>timeSec>=c.start&&timeSec<c.end); if(!clip) clip=clips[clips.length-1]; if(!clip) return; const slotIdx=photoSlots.findIndex(s=>s.key===clip.key); const src=userPhotos[slotIdx]; if(!src) return; const img=await getImg(src); if(!img) return; const local=Math.max(0,Math.min(1,(timeSec-clip.start)/clip.duration)); let scale=sampleKFs(clip.scaleKFs,local); if(!scale) scale=[1,1]; if(!Array.isArray(scale)) scale=[scale,scale]; let loc=sampleKFs(clip.locKFs,local); if(!loc) loc=[540,960]; if(!Array.isArray(loc)) loc=[540,960]; let rot=sampleKFs(clip.rotKFs,local); if(rot==null) rot=0; if(Array.isArray(rot)) rot=rot[0]; let op=sampleKFs(clip.opKFs,local); if(op==null) op=1; if(Array.isArray(op)) op=op[0]; let shakeX=0, shakeY=0, extraScale=1, hue=0, bright=1, blur=0, mirrorX=1; (clip.allEffects||[]).forEach(eff=>{ const p=eff.props; const getVal=(o)=> o ? (o.kfs ? sampleKFs(o.kfs, local) : o.value) : 0; if(eff.id.includes('oscillate')||eff.id.includes('shake')||eff.id.includes('vibrat')||eff.id.includes('swing')||eff.id.includes('jelly')||eff.id.includes('random')){ const mag=getVal(p.mag||p.amount||p.strength||p.intensity); const freq=getVal(p.freq||p.frequency||p.speed)||0.5; if(mag){ shakeX+=Math.sin(timeSec*2*Math.PI*freq*8)*mag*0.8; shakeY+=Math.cos(timeSec*2*Math.PI*freq*8)*mag*0.6; } } if(eff.id.includes('tile')||eff.id.includes('mirror')||eff.id.includes('flip')){ if(scale[0]<0) mirrorX=-1; const ts=getVal(p.scale); if(ts<0) mirrorX=-1; } if(eff.id.includes('hue')||eff.id.includes('color')){ hue+=getVal(p.hue||p.shift||p.amount); } if(eff.id.includes('exposure')||eff.id.includes('bright')){ const ex=getVal(p.exposure||p.brightness||p.amount); if(ex) bright+=ex*0.5; } if(eff.id.includes('blur')){ blur+=Math.abs(getVal(p.blur||p.amount||p.radius)); } if(eff.id.includes('punch')||eff.id.includes('zoom')||eff.id.includes('bounce')){ const amt=getVal(p.amount||p.scale||p.mag); if(amt) extraScale+=amt*0.01; } }); ctx.save(); ctx.fillStyle='#000'; ctx.fillRect(0,0,540,960); ctx.globalAlpha=Math.max(0,Math.min(1,op)); let filters=[]; if(hue) filters.push(`hue-rotate(${hue%360}deg)`); if(bright!==1) filters.push(`brightness(${bright})`); if(blur>0.5) filters.push(`blur(${Math.min(blur,6)}px)`); ctx.filter=filters.join(' ')||'none'; const cx=(loc[0]/2)+shakeX; const cy=(loc[1]/2)+shakeY; ctx.translate(cx,cy); ctx.rotate((rot||0)*Math.PI/180); ctx.scale(mirrorX,1); const baseScale=Math.max(540/img.width,960/img.height); const w=img.width*baseScale*Math.abs(scale[0])*extraScale; const h=img.height*baseScale*Math.abs(scale[1])*extraScale; ctx.drawImage(img,-w/2,-h/2,w,h); ctx.restore(); ctx.filter='none'; }
-function togglePlay(){
-  if(!clips.length) return; if(userPhotos.some(u=>!u)) return;
-  const btn=document.getElementById('mainPlayBtn'); const icon=document.getElementById('playIcon'); const label=document.getElementById('playLabel'); const bigIcon=document.getElementById('bigPlayIcon');
-  if(isPlaying){ isPlaying=false; pausedAt=performance.now()-startTime; cancelAnimationFrame(rafId); audioEl.pause(); btn.classList.remove('playing'); label.innerText='PLAY'; icon.innerHTML='<path d="M8 5v14l11-7z"/>'; bigIcon.innerHTML='<path d="M8 5v14l11-7z"/>'; document.getElementById('overlayBtn').style.display='flex'; }
-  else{ isPlaying=true; audioEl.play().catch(()=>{}); startTime=performance.now()-pausedAt; btn.classList.add('playing'); label.innerText='PAUSE'; icon.innerHTML='<path d="M6 5h4v14H6zM14 5h4v14h-4z"/>'; bigIcon.innerHTML='<path d="M6 5h4v14H6zM14 5h4v14h-4z"/>'; document.getElementById('overlayBtn').style.display='none'; async function loop(now){ if(!isPlaying) return; let elapsed=(now-startTime)/1000; if(elapsed>=totalTimeSec){ elapsed=0; startTime=now; audioEl.currentTime=0; audioEl.play().catch(()=>{}); } await drawFrameAt(elapsed); rafId=requestAnimationFrame(loop); } rafId=requestAnimationFrame(loop); }
-}
-let ffmpeg=null;
-async function getFFmpeg(){ if(ffmpeg) return ffmpeg; const {createFFmpeg}=FFmpeg; const WORKER='https://proxy.alyzsaderz.workers.dev'; ffmpeg=createFFmpeg({log:false, corePath: WORKER+'/?url='+encodeURIComponent('https://unpkg.com/@ffmpeg/core@0.12.6/dist/ffmpeg-core.js')}); await ffmpeg.load(); return ffmpeg; }
-// REAL DOWNLOAD - PROGRESS NYAMBUNG KE FRAME BENERAN, BUKAN TIMER DUMMY
-async function renderDownload(){
-  if(userPhotos.some(u=>!u)) return;
-  const btn=document.getElementById('dlBtn'); const txt=document.getElementById('dlText'); const bg=document.getElementById('dlProgressBg'); const bar=document.getElementById('progBar'); const prog=document.getElementById('prog');
-  btn.classList.add('rendering'); btn.disabled=true; prog.style.display='block';
-  const setP=(p,label)=>{ bg.style.width=p+'%'; bar.style.width=p+'%'; if(label) txt.innerText=label; };
+function parseXMLReal(xmlDoc){ const scene=xmlDoc.querySelector('scene'); fps=parseNum(scene?.getAttribute('fps'),30); totalTimeSec=parseNum(scene?.getAttribute('totalTime'),0)/1000 || 14.9; const shapes=[...xmlDoc.getElementsByTagName('shape')]; const photoShapes=shapes.filter(s=>{ if(s.getAttribute('hidden')==='true') return false; if(s.getAttribute('fillType')!=='media') return false; if(!s.getAttribute('fillImage')) return false; return true; }); const slotMap=new Map(); const allClips=[]; photoShapes.forEach(s=>{ const key=s.getAttribute('fillImage'); const start=parseNum(s.getAttribute('startTime'),0)/1000; const end=parseNum(s.getAttribute('endTime'),0)/1000; const tf=s.querySelector('transform'); const allEffects=[...s.getElementsByTagName('effect')].map(e=>{ const props={}; [...e.getElementsByTagName('property')].forEach(p=>{ const pn=p.getAttribute('name'); const kfs=[...p.querySelectorAll('kf')].map(k=>({t:parseNum(k.getAttribute('t'),0),v:parseNum(k.getAttribute('v'),0)})); props[pn]=kfs.length?{kfs}:{value:parseNum(p.getAttribute('value'),0)}; }); return {id:(e.getAttribute('id')||'').toLowerCase(), props}; }); const clip={key,start,end,duration:Math.max(end-start,0.05),scaleKFs:getKFs(tf,'scale'),locKFs:getKFs(tf,'location'),rotKFs:getKFs(tf,'rotation'),opKFs:getKFs(tf,'opacity'),allEffects}; allClips.push(clip); if(!slotMap.has(key)) slotMap.set(key,{key,firstStart:start,clips:[clip]}); else slotMap.get(key).clips.push(clip); }); allClips.sort((a,b)=>a.start-b.start); const slots=[...slotMap.values()].sort((a,b)=>a.firstStart-b.firstStart); return {slots,clips:allClips}; }
+function openDetailLocal(t){ const m=t.filename.match(/^(.*?)(\d+)\.xml$/); currentName=m?m[1]:'preset'; currentId=m?parseInt(m[2]):1; const parsed=parseXMLReal(t.xmlDoc); clips=parsed.clips; photoSlots=parsed.slots; setupDetail(t.title); }
+async function openViralDetail(t){
   try{
-    setP(2,'MEMULAI...');
-    const ff=await getFFmpeg(); const {fetchFile}=FFmpeg;
-    setP(5,'LOAD AUDIO...');
-    try{ const ar=await fetch(audioEl.src); ff.FS('writeFile','audio.mp3',await fetchFile(await ar.blob())); }catch(e){}
-    const totalFrames=Math.floor(totalTimeSec*fps);
-    for(let f=0; f<totalFrames; f++){
-      await drawFrameAt(f/fps);
-      const url=canvas.toDataURL('image/jpeg',0.85);
-      const bin=atob(url.split(',')[1]);
-      const bytes=new Uint8Array(bin.length);
-      for(let i=0;i<bin.length;i++) bytes[i]=bin.charCodeAt(i);
-      ff.FS('writeFile',`frame_${String(f).padStart(4,'0')}.jpg`,bytes);
-      if(f%10===0 || f===totalFrames-1){
-        const p=Math.floor(5 + (f/totalFrames)*75);
-        setP(p, `RENDERING ${p}% • ${f+1}/${totalFrames}`);
-      }
+    const html = await fetch(PROXY(t.url)).then(r=>r.text());
+    const doc = new DOMParser().parseFromString(html,'text/html');
+    const xmlLink = [...doc.querySelectorAll('a[href]')].find(a=> (a.getAttribute('href')||'').includes('.xml'))?.getAttribute('href');
+    if(xmlLink){
+      const xmlText = await fetch(PROXY(new URL(xmlLink, t.url).toString())).then(r=>r.text());
+      const xmlDoc = new DOMParser().parseFromString(xmlText,'text/xml');
+      const parsed=parseXMLReal(xmlDoc); clips=parsed.clips; photoSlots=parsed.slots;
+      const mm=t.id.match(/(\d+)$/); currentId=mm?parseInt(mm[1]):1; currentName=t.id.replace(/\d+$/,'');
+      setupDetail(t.title); return;
     }
-    setP(88,'ENCODING MP4...');
-    const outName=`AlyzPreset${currentId}.mp4`;
-    try{ await ff.run('-framerate',String(fps),'-i','frame_%04d.jpg','-i','audio.mp3','-c:v','libx264','-pix_fmt','yuv420p','-c:a','aac','-shortest',outName); }
-    catch(e){ await ff.run('-framerate',String(fps),'-i','frame_%04d.jpg','-c:v','libx264','-pix_fmt','yuv420p',outName); }
-    setP(96,'MENYIAPKAN FILE...');
-    const data=ff.FS('readFile',outName);
-    const blob=new Blob([data.buffer],{type:'video/mp4'});
-    const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=outName; a.click();
-    for(let f=0;f<totalFrames;f++){ try{ ff.FS('unlink',`frame_${String(f).padStart(4,'0')}.jpg`); }catch(e){} }
-    try{ ff.FS('unlink',outName); ff.FS('unlink','audio.mp3'); }catch(e){}
-    btn.classList.remove('rendering'); btn.classList.add('success');
-    setP(100,'BERHASIL • TERSIMPAN');
-    setTimeout(()=>{ btn.classList.remove('success'); txt.innerText='DOWNLOAD'; bg.style.width='0%'; bar.style.width='0%'; prog.style.display='none'; },2400);
-  }catch(err){
-    btn.classList.remove('rendering');
-    txt.innerText='GAGAL, COBA LAGI';
-    setTimeout(()=>{ txt.innerText='DOWNLOAD'; bg.style.width='0%'; bar.style.width='0%'; prog.style.display='none'; },2000);
-  }
-  btn.disabled=false; updateSlotsState();
+  }catch(e){}
+  clips=[{key:'c1',start:0,end:5,duration:5,scaleKFs:[{t:0,v:[1,1]},{t:1,v:[1.4,1.4]}],locKFs:[{t:0,v:[540,960]}],rotKFs:[],opKFs:[],allEffects:[]},{key:'c2',start:5,end:10,duration:5,scaleKFs:[{t:0,v:[1.4,1.4]},{t:1,v:[1,1]}],locKFs:[{t:0,v:[540,960]}],rotKFs:[],opKFs:[],allEffects:[]},{key:'c3',start:10,end:14.9,duration:4.9,scaleKFs:[{t:0,v:[1,1]},{t:1,v:[1.3,1.3]}],locKFs:[{t:0,v:[540,960]}],rotKFs:[],opKFs:[],allEffects:[]}];
+  photoSlots=[{key:'c1',firstStart:0,clips:[clips[0]]},{key:'c2',firstStart:5,clips:[clips[1]]},{key:'c3',firstStart:10,clips:[clips[2]]}];
+  totalTimeSec=14.9; fps=30; currentId=1; currentName=t.id; audioEl.src = PROXY(t.previewUrl); setupDetail(t.title);
 }
+function setupDetail(title){
+  userPhotos=new Array(photoSlots.length).fill(null); isPlaying=false; pausedAt=0; cancelAnimationFrame(rafId); audioEl.pause(); audioEl.currentTime=0;
+  document.getElementById('detailTitle').innerText=title.toUpperCase();
+  document.getElementById('photoCountBadge').innerText=photoSlots.length+' • '+totalTimeSec.toFixed(1)+'s';
+  document.getElementById('slotsInfo').innerText=`0 / ${photoSlots.length}`;
+  document.getElementById('dlBtn').disabled=true; document.getElementById('playLabel').innerText='PLAY'; document.getElementById('mainPlayBtn').classList.remove('playing');
+  const slotsEl=document.getElementById('slots'); slotsEl.innerHTML='';
+  photoSlots.forEach((slot,idx)=>{
+    const label=document.createElement('label'); label.className='shape-card'+(idx===0?' active':'');
+    label.innerHTML=`<img><div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>SHAPE ${idx+1}</div><span class="num2">SHAPE ${idx+1}</span><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></span><input type="file" accept="image/*" hidden>`;
+    const input=label.querySelector('input'); const img=label.querySelector('img');
+    label.addEventListener('click',()=>{ document.querySelectorAll('.shape-card').forEach(c=>c.classList.remove('active')); label.classList.add('active'); if(userPhotos[idx]) drawFrameAt(slot.clips[0].start); });
+    input.onchange=e=>{ const f=e.target.files[0]; if(!f) return; const url=URL.createObjectURL(f); userPhotos[idx]=url; img.src=url; label.classList.add('filled'); document.querySelectorAll('.shape-card').forEach(c=>c.classList.remove('active')); label.classList.add('active'); updateSlotsState(); drawFrameAt(slot.clips[0].start); };
+    slotsEl.appendChild(label);
+  });
+  ctx.fillStyle='#000'; ctx.fillRect(0,0,540,960);
+  document.getElementById('detail').classList.add('show'); document.getElementById('detail').scrollTop=0;
+}
+function updateSlotsState(){ const f=userPhotos.filter(Boolean).length; document.getElementById('slotsInfo').innerText=`${f} / ${photoSlots.length}`; document.getElementById('dlBtn').disabled=f!==photoSlots.length; }
+function closeDetail(){ isPlaying=false; cancelAnimationFrame(rafId); audioEl.pause(); document.getElementById('detail').classList.remove('show'); document.getElementById('playLabel').innerText='PLAY'; document.getElementById('mainPlayBtn').classList.remove('playing'); document.getElementById('bigPlayIcon').innerHTML='<path d="M8 5v14l11-7z"/>'; document.getElementById('playIcon').innerHTML='<path d="M8 5v14l11-7z"/>'; }
+let imgCache={}; function getImg(s){ return new Promise(res=>{ if(imgCache[s]) return res(imgCache[s]); const im=new Image(); im.src=s; im.onload=()=>{ imgCache[s]=im; res(im); }; im.onerror=()=>res(null); }); }
+async function drawFrameAt(timeSec){ let clip=clips.find(c=>timeSec>=c.start&&timeSec<c.end); if(!clip) clip=clips[clips.length-1]; if(!clip) return; const si=photoSlots.findIndex(s=>s.key===clip.key); const src=userPhotos[si]; if(!src) return; const img=await getImg(src); if(!img) return; const local=Math.max(0,Math.min(1,(timeSec-clip.start)/clip.duration)); let scale=sampleKFs(clip.scaleKFs,local); if(!scale) scale=[1,1]; if(!Array.isArray(scale)) scale=[scale,scale]; let loc=sampleKFs(clip.locKFs,local); if(!loc) loc=[540,960]; if(!Array.isArray(loc)) loc=[540,960]; let rot=sampleKFs(clip.rotKFs,local); if(rot==null) rot=0; if(Array.isArray(rot)) rot=rot[0]; let op=sampleKFs(clip.opKFs,local); if(op==null) op=1; if(Array.isArray(op)) op=op[0]; let shakeX=0, shakeY=0, extra=1, hue=0, bright=1, blur=0, mirrorX=1; (clip.allEffects||[]).forEach(eff=>{ const p=eff.props; const gv=o=> o?(o.kfs?sampleKFs(o.kfs,local):o.value):0; if(eff.id.includes('oscillate')||eff.id.includes('shake')||eff.id.includes('vibrat')||eff.id.includes('swing')||eff.id.includes('random')){ const mag=gv(p.mag||p.amount||p.strength); const freq=gv(p.freq||p.frequency||p.speed)||0.5; if(mag){ shakeX+=Math.sin(timeSec*2*Math.PI*freq*8)*mag*0.8; shakeY+=Math.cos(timeSec*2*Math.PI*freq*8)*mag*0.6; } } if(eff.id.includes('tile')||eff.id.includes('mirror')||eff.id.includes('flip')){ if(scale[0]<0) mirrorX=-1; } if(eff.id.includes('hue')) hue+=gv(p.hue||p.shift); if(eff.id.includes('exposure')||eff.id.includes('bright')) bright+=gv(p.exposure||p.brightness)*0.5; if(eff.id.includes('blur')) blur+=Math.abs(gv(p.blur||p.amount)); }); ctx.save(); ctx.fillStyle='#000'; ctx.fillRect(0,0,540,960); ctx.globalAlpha=Math.max(0,Math.min(1,op)); let fl=[]; if(hue) fl.push(`hue-rotate(${hue%360}deg)`); if(bright!==1) fl.push(`brightness(${bright})`); if(blur>0.5) fl.push(`blur(${Math.min(blur,6)}px)`); ctx.filter=fl.join(' ')||'none'; const cx=(loc[0]/2)+shakeX; const cy=(loc[1]/2)+shakeY; ctx.translate(cx,cy); ctx.rotate((rot||0)*Math.PI/180); ctx.scale(mirrorX,1); const bs=Math.max(540/img.width,960/img.height); const w=img.width*bs*Math.abs(scale[0])*extra; const h=img.height*bs*Math.abs(scale[1])*extra; ctx.drawImage(img,-w/2,-h/2,w,h); ctx.restore(); ctx.filter='none'; }
+function togglePlay(){ if(!clips.length) return; if(userPhotos.some(u=>!u)) return; const btn=document.getElementById('mainPlayBtn'); const icon=document.getElementById('playIcon'); const label=document.getElementById('playLabel'); const big=document.getElementById('bigPlayIcon'); if(isPlaying){ isPlaying=false; pausedAt=performance.now()-startTime; cancelAnimationFrame(rafId); audioEl.pause(); btn.classList.remove('playing'); label.innerText='PLAY'; icon.innerHTML='<path d="M8 5v14l11-7z"/>'; big.innerHTML='<path d="M8 5v14l11-7z"/>'; document.getElementById('overlayBtn').style.display='flex'; }else{ isPlaying=true; audioEl.play().catch(()=>{}); startTime=performance.now()-pausedAt; btn.classList.add('playing'); label.innerText='PAUSE'; icon.innerHTML='<path d="M6 5h4v14H6zM14 5h4v14h-4z"/>'; big.innerHTML='<path d="M6 5h4v14H6zM14 5h4v14h-4z"/>'; document.getElementById('overlayBtn').style.display='none'; async function loop(now){ if(!isPlaying) return; let el=(now-startTime)/1000; if(el>=totalTimeSec){ el=0; startTime=now; audioEl.currentTime=0; audioEl.play().catch(()=>{}); } await drawFrameAt(el); rafId=requestAnimationFrame(loop); } rafId=requestAnimationFrame(loop); } }
+let ffmpeg=null; async function getFFmpeg(){ if(ffmpeg) return ffmpeg; const {createFFmpeg}=FFmpeg; const tries=[PROXY('https://unpkg.com/@ffmpeg/core@0.12.6/dist/ffmpeg-core.js'), PROXY('https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.6/dist/ffmpeg-core.js')]; for(const cp of tries){ try{ const ff=createFFmpeg({log:false, corePath:cp}); await Promise.race([ff.load(), new Promise((_,rj)=> setTimeout(()=>rj(new Error('timeout')),15000))]); ffmpeg=ff; return ff; }catch(e){ continue; } } throw new Error('ffmpeg gagal'); }
+async function renderDownload(){ if(userPhotos.some(u=>!u)) return; const btn=document.getElementById('dlBtn'); const txt=document.getElementById('dlText'); const bg=document.getElementById('dlProgressBg'); const bar=document.getElementById('progBar'); const prog=document.getElementById('prog'); btn.classList.add('rendering'); btn.disabled=true; prog.style.display='block'; const setP=(p,l)=>{ bg.style.width=p+'%'; bar.style.width=p+'%'; if(l) txt.innerText=l; }; try{ setP(2,'MEMULAI...'); let ff=null; try{ ff=await getFFmpeg(); }catch(e){} if(!ff){ const stream=canvas.captureStream(30); const chunks=[]; const rec=new MediaRecorder(stream,{mimeType:'video/webm;codecs=vp9', videoBitsPerSecond:5000000}); rec.ondataavailable=e=>{ if(e.data.size) chunks.push(e.data); }; const done=new Promise(r=> rec.onstop=r); rec.start(200); audioEl.currentTime=0; audioEl.play().catch(()=>{}); const st=performance.now(); while(performance.now()-st < totalTimeSec*1000){ const el=(performance.now()-st)/1000; await drawFrameAt(el); const p=Math.floor(5+(el/totalTimeSec)*85); setP(p,`RECORDING ${p}%`); await new Promise(r=> setTimeout(r,33)); } rec.stop(); audioEl.pause(); await done; const blob=new Blob(chunks,{type:'video/webm'}); const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=`AlyzPreset${currentId}.webm`; a.click(); btn.classList.remove('rendering'); btn.classList.add('success'); setP(100,'BERHASIL • TERSIMPAN'); setTimeout(()=>{ btn.classList.remove('success'); txt.innerText='DOWNLOAD'; bg.style.width='0%'; prog.style.display='none'; },2400); btn.disabled=false; updateSlotsState(); return; } const {fetchFile}=FFmpeg; setP(5,'LOAD AUDIO...'); try{ const ar=await fetch(audioEl.src); ff.FS('writeFile','audio.mp3',await fetchFile(await ar.blob())); }catch(e){} const totalFrames=Math.floor(totalTimeSec*fps); for(let f=0;f<totalFrames;f++){ await drawFrameAt(f/fps); const url=canvas.toDataURL('image/jpeg',0.82); const bin=atob(url.split(',')[1]); const bytes=new Uint8Array(bin.length); for(let i=0;i<bin.length;i++) bytes[i]=bin.charCodeAt(i); ff.FS('writeFile',`frame_${String(f).padStart(4,'0')}.jpg`,bytes); if(f%10===0||f===totalFrames-1){ const p=Math.floor(5+(f/totalFrames)*75); setP(p,`RENDERING ${p}% • ${f+1}/${totalFrames}`); } } setP(88,'ENCODING MP4...'); const out=`AlyzPreset${currentId}.mp4`; try{ await ff.run('-framerate',String(fps),'-i','frame_%04d.jpg','-i','audio.mp3','-c:v','libx264','-pix_fmt','yuv420p','-c:a','aac','-shortest',out); }catch(e){ await ff.run('-framerate',String(fps),'-i','frame_%04d.jpg','-c:v','libx264','-pix_fmt','yuv420p',out); } setP(96,'MENYIAPKAN FILE...'); const data=ff.FS('readFile',out); const blob=new Blob([data.buffer],{type:'video/mp4'}); const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=out; a.click(); for(let f=0;f<totalFrames;f++){ try{ ff.FS('unlink',`frame_${String(f).padStart(4,'0')}.jpg`); }catch(e){} } btn.classList.remove('rendering'); btn.classList.add('success'); setP(100,'BERHASIL • TERSIMPAN'); setTimeout(()=>{ btn.classList.remove('success'); txt.innerText='DOWNLOAD'; bg.style.width='0%'; prog.style.display='none'; },2400); }catch(err){ btn.classList.remove('rendering'); txt.innerText='GAGAL: '+(err.message||'COBA LAGI'); setTimeout(()=>{ txt.innerText='DOWNLOAD'; bg.style.width='0%'; prog.style.display='none'; },2500); } btn.disabled=false; updateSlotsState(); }
 </script>
 </body>
 </html>
